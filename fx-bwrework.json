@@ -9,5 +9,17 @@
       "fxmanifest.lua",
       "ui folder"
     ]
+  },
+  {
+    "version": "1.3",
+    "changelog": [
+      "Fixed the dock and city hall buildings being loaded twice.",
+      "Fixed flickering display-case glass inside the shops.",
+      "Lower VRAM use: interior reflection textures reduced and far shop models simplified, about 325 MB less with no visible difference."
+    ],
+    "updateFiles": [
+      "fx-bwrework",
+      "fx-bwreworkloader",
+    ]
   }
 ]
