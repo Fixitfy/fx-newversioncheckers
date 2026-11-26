@@ -40,5 +40,31 @@
       "c/camera.lua", 
       "EXPORTS.md"
     ]
+  },
+  {
+    "version": "1.2",
+    "changelog": [
+      "Place names from the game map (towns, lakes, rivers, landmarks) now show on the 3D map in their real places as you fly closer.",
+      "Fog of war support: with dd_fogofwar running, places you have not explored yet stay hidden on the 3D map.",
+      "The camera can now reach Tumbleweed and its mines. The camera limits can be changed in config.",
+      "New privacy setting: choose who you still see while the map is open (people near you, nobody or everyone).",
+      "Blip Manager: a place can be set back to its config value, and the setup wizard can undo all changes or start from an empty map.",
+      "The setup wizard now finds every location of a shop that stands in several towns, with the right name and icon.",
+      "The setup wizard list is now grouped by category, and every blip can be edited before it is added.",
+      "Markers floating in the air now sit on the ground.",
+      "A player who turned invisible while your map was open no longer becomes visible when you close it.",
+      "Update note: the new settings are optional. Without them the map works as before. The database updates itself, no SQL needed."
+    ],
+    "updateFiles": [
+      "fxmanifest.lua",
+      "config.lua",
+      "config_mapnames.lua",
+      "locales.lua",
+      "c/ all files",
+      "s/ all files",
+      "ui/ all files",
+      "setup/sql/install.sql",
+      "setup/mapnames.json"
+    ]
   }
 ]
