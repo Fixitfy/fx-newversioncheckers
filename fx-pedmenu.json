@@ -192,5 +192,21 @@
       "s/s.lua",
       "fxmanifest.lua"
     ]
+  },
+  {
+    "version": "1.9",
+    "changelog": [
+      "Reviving as a ped no longer leaves the character invisible or waiting - you get up right away.",
+      "Health and stamina no longer drop after a revive or a txAdmin heal.",
+      "LeMat: switching to the shotgun barrel no longer deletes the revolver rounds, and the shotgun no longer reloads by itself and breaks the ped.",
+      "LeMat: R reloads the shotgun barrel, and the ammo counter no longer shows -1 or strange symbols.",
+      "LeMat shotgun ammo boxes are now accepted while you are a ped.",
+      "Dual wield: drawing the second gun no longer loses ammo, and ammo boxes work when both guns are empty.",
+      "Dual wield: the reload hint now shows under the gun that is actually empty.",
+      "Two LeMats: pressing R with no shells in shotgun mode no longer breaks the character.",
+      "Closed an exploit that let ammo be obtained improperly.",
+      "Guns must now be put away before turning into an animal; players get a notification and their weapons and ammo stay safe."
+    ],
+    "updateFiles": ["c/c.lua", "s/s.lua", "config.lua (new locale key: animal_weapons_away)", "INSTALL-VORP.md", "fxmanifest.lua"]
   }
 ]
