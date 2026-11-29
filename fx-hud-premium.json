@@ -452,5 +452,21 @@
       "fxmanifest.lua",
       "setups/EXPORTS-FILTERS.md"
     ]
+  },
+  {
+    "version": "3.7.2",
+    "changelog": [
+      "Drinking a bottle in several sips or eating in several bites no longer shows interaction failed twice and no longer gives the item back.",
+      "Closed an exploit that let a consumable be used more than once (VORP).",
+      "New: a short message tells the player to try again if the inventory is still busy when an item is used."
+    ],
+    "updateFiles": [
+      "s/s.lua",
+      "c/c.lua",
+      "framework/frameworks.lua",
+      "consumables.lua (edited it? keep your Config.Consumables block, copy everything below it from the new file)",
+      "config.lua (optional: new Locale inventoryBusy)",
+      "fxmanifest.lua"
+    ]
   }
 ]
