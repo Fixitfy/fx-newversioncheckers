@@ -112,5 +112,33 @@
     "krakenStudio-Compatibiliy/config_clubs.lua",
     "fxmanifest.lua"
     ]
+  },
+  {
+    "version": "1.5",
+    "changelog": [
+      "Fixed: the player no longer gets stuck in a corner without control when entering a room.",
+      "Fixed: pair dances no longer play in the air, both characters stand properly on the floor.",
+      "Fixed: the dance camera glides smoothly between shots, and zooming with the mouse wheel works.",
+      "New: /nightclubsetup - place the guest, the dancer, the dance spots (Kiss, Hug...), the bed spot, the room cameras and the booking NPC in game with see-through copies.",
+      "New: /nightclubdancers - place the stage dancers, backstage, finale and bow points, pick the leader; lines show each dancer's walk onto the stage (green clear, red blocked).",
+      "New: Replay plays the dance on the copies so cameras can be set on the real dance.",
+      "New: Save gives a ready config_clubs.lua block in a small window with a Copy button.",
+      "New: separate animation packs now work by dropping them into the addons folder.",
+      "New settings in config.lua: Config.SetupCommand, Config.DancersSetupCommand, Config.SetupDebug."
+    ],
+    "updateFiles": [
+      "c/c.lua",
+      "c/setup.lua",
+      "s/s.lua",
+      "s/opensource.lua",
+      "framework/frameworks.lua",
+      "config.lua",
+      "locales.lua",
+      "ui/index.html",
+      "ui/assets/output.js",
+      "ui/assets/output.css",
+      "addons/README.txt",
+      "fxmanifest.lua"
+    ]
   }
 ]
