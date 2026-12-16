@@ -46,5 +46,36 @@
       "s/shops.lua",
       "locales.lua"
     ]
+  },
+    {
+    "version": "1.3",
+    "changelog": [
+      "[ADD] Multi-part items: one item can now place more than one object, for example a left and right earring worn as a single item. Config.BoneCheck can stay on.",
+      "[ADD] Admin panel: new Parts box to add extra objects and adjust each part separately. They are written into the copied config automatically.",
+      "[ADD] New example item: pearlearringset (Pearl Earrings Pair). VORP: re-run fx_accessories.sql, your existing data is kept. Copy pearlearringset.png into your inventory images.",
+      "[ADD] Push to talk now works while a menu is open. Keys do not reach the game while typing in a text field.",
+      "[FIX] Accessories no longer stay on after switching characters without leaving the server.",
+      "[FIX] Untranslated texts in the menus and admin panel now follow the selected language. Missing translations fall back to English.",
+      "[CHANGE] Startup console messages are grouped into one tidy box.",
+      "[NOTE] New setting Config.MenuPushToTalk in config.lua. If you do not add it, push to talk stays on.",
+      "[NOTE] New locale keys in locales.lua (Parts section and ui_ keys). Copy them if you edited your locales.",
+      "[NOTE] frameworks.lua and versionchecker.lua must be updated together."
+    ],
+    "updateFiles": [
+      "fxmanifest.lua",
+      "frameworks.lua",
+      "versionchecker.lua",
+      "config.lua / new: Config.MenuPushToTalk",
+      "config_items.lua / new: pearlearringset",
+      "locales.lua / new keys",
+      "fx_accessories.sql",
+      "c/c.lua",
+      "c/functions.lua",
+      "s/s.lua",
+      "ui/index.html",
+      "ui/script.js",
+      "ui/style.css",
+      "ui/assets/inventoryitemimages/pearlearringset.png"
+    ]
   }
 ]
