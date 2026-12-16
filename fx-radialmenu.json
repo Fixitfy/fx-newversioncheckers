@@ -17,13 +17,40 @@
   {
     "version": "1.3",
     "changelog": [
-      "Fixed bug in robbery operations. For VORP and RSG",
+      "Fixed bug in robbery operations. For VORP and RSG"
     ],
     "updateFiles": [
       "fxmanifest.lua",
       "client folder",
       "server folder"
     ]
+  },
+  {
+    "version": "1.4",
+    "changelog": [
+      "Fixed: opening and closing the menu fast no longer leaves the mouse or Alt key locked or the screen effect stuck",
+      "Fixed: walking with the menu open, scroll, Q, E, R and X no longer reach the game",
+      "Fixed: a carried player no longer falls through the map when put down",
+      "Fixed: a missing duel flag no longer sends players under the map, removing your duel no longer removes everyone's",
+      "Fixed: hidden buttons no longer leave gaps in the wheel",
+      "Fixed: closed several server-side exploits in robbery, search and duel",
+      "New: native style, RDR2's own wheel with search, quick select and a player settings panel",
+      "New: buttons can have a description, a cooldown, hold to confirm and show only in a situation",
+      "New: your own icons from a PNG file or an image link",
+      "New: built-in notifications and progress bar",
+      "New: Discord logs for robbery, lawman search and duel bets",
+      "New: robbery rules, job aliases, delayed dead menu calls as a search area",
+      "New: collar, sleeves and bandana remembered at the next login, gun cleaning, using inventory items from the menu",
+      "New: push to talk while the menu is open, texts moved to locales",
+      "Settings are split into config_radialmenu.lua, config_blips.lua, config_server.lua and locales. See HOW TO UPDATE.md"
+    ],
+    "updateFiles": [
+      "Replace the whole folder",
+      "config_radialmenu.lua (new file)",
+      "config_blips.lua (new file)",
+      "config_server.lua (new file)",
+      "server/fxlog.lua (new file)",
+      "locales folder (new)"
+    ]
   }
 ]
-
