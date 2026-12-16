@@ -468,5 +468,40 @@
       "config.lua (optional: new Locale inventoryBusy)",
       "fxmanifest.lua"
     ]
+  },
+  {
+    "version": "3.7.3",
+    "changelog": [
+      "Temperature now follows Config.DegreeUnit for everyone. Players with Fahrenheit in their game menu no longer lose hunger and thirst all the time.",
+      "Thirst uses its own heat setting instead of hunger's.",
+      "/hudmenu: money, gold, clock, ID and location can be resized, and the logo switch and size work right away.",
+      "The HUD stays hidden when another script hides it while the character loads.",
+      "New: players can stop eating, drinking or bandaging with X. Nothing is applied and the item is given back (Config.ConsumableCancel).",
+      "New: Discord logs for item use, refunds, blocked uses, level ups and admin commands (config_server.lua).",
+      "New: push to talk works while /hudmenu is open (Config.MenuPushToTalk).",
+      "New: extra voice range key next to F11 for pma-voice (Config.VoiceAndProximity.CycleKey).",
+      "All texts are now in locales.lua (English + Turkish), including /hudmenu.",
+      "/duyuru is now /hudannounce. An older config.lua keeps its own command.",
+      "Note: the new config.lua settings are optional. Without them everything works as before."
+    ],
+    "updateFiles": [
+      "c/c.lua",
+      "c/opensource.lua",
+      "s/s.lua",
+      "s/opensource.lua",
+      "s/fxlog.lua (new file)",
+      "s/functions.lua (new file)",
+      "locales.lua (new file, translated texts from config.lua go here)",
+      "config_server.lua (new file, Discord webhooks)",
+      "framework/frameworks.lua",
+      "consumables.lua (edited it? keep your Config.Consumables block, copy everything below it from the new file)",
+      "config.lua (optional: new Config.ConsumableCancel, Config.MenuPushToTalk, Config.VoiceAndProximity.CycleKey)",
+      "ui/index.html",
+      "ui/assets/main.js",
+      "ui/assets/style.css",
+      "fxmanifest.lua",
+      "setups/EXPORTS.md",
+      "setups/SETUP-PMA&SALTY.md"
+    ]
   }
 ]
