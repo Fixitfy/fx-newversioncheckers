@@ -2,12 +2,21 @@
   {
     "version": "1.0",
     "changelog": [
-      "Bla bla bla",
-      "Fixed all bugs on F8"
+      "All reported bugs have been fixed."
     ],
     "updateFiles": [
+      "fxmanifest.lua"
+    ]
+  },
+  {
+    "version": "1.1",
+    "changelog": [
+      "The problem of rain and snow getting inside the house has been fixed."
+    ],
+    "updateFiles": [
+      "stream",
       "fxmanifest.lua",
-      "ui folder"
     ]
   }
 ]
+
