@@ -1,0 +1,13 @@
+[
+  {
+    "version": "1.0",
+    "changelog": [
+      "First public release of fx-propcastle.",
+      "Fixed all bugs on F8"
+    ],
+    "updateFiles": [
+      "fxmanifest.lua",
+      "ui folder"
+    ]
+  }
+]
