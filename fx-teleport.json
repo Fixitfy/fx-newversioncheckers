@@ -1,0 +1,11 @@
+[
+  {
+    "version": "1.2",
+    "changelog": [
+      "Fixed known bugs."
+    ],
+    "updateFiles": [
+      "All files except config.lua"
+    ]
+  }
+]

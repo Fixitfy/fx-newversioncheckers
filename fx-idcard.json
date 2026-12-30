@@ -1,0 +1,11 @@
+[
+  {
+    "version": "1.3",
+    "changelog": [
+      "Fixed the \"You do not have a passport photo\" error."
+    ],
+    "updateFiles": [
+      "All files except config.lua"
+    ]
+  }
+]
