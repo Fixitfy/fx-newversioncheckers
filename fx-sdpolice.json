@@ -15,7 +15,7 @@
     ],
     "updateFiles": [
       "stream",
-      "fxmanifest.lua",
+      "fxmanifest.lua"
     ]
   }
 ]
